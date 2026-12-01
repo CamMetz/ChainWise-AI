@@ -1,0 +1,31 @@
+Dataset,Variable,Data Type,Description,Role
+DataCo,Type,object,Payment method,Feature
+DataCo,Days for shipment (scheduled),int64,Planned shipping duration in days,Feature
+DataCo,Category Name,object,Product category,Feature
+DataCo,Customer Segment,object,Customer market segment,Feature
+DataCo,Department Name,object,Product department,Feature
+DataCo,Market,object,Geographical market,Feature
+DataCo,Order Country,object,Order destination country,Feature
+DataCo,Order Region,object,Order destination region,Feature
+DataCo,Order Item Discount Rate,float64,Proportional discount applied to the item,Feature
+DataCo,Order Item Product Price,float64,Price of the ordered product,Feature
+DataCo,Order Item Quantity,int64,Number of units ordered,Feature
+DataCo,Shipping Mode,object,Selected shipping service,Feature
+DataCo,Order Year,int32,Year extracted from the order date,Engineered feature
+DataCo,Order Month,int32,Month extracted from the order date,Engineered feature
+DataCo,Order Day of Week,int32,"Day of week, Monday = 0 and Sunday = 6",Engineered feature
+DataCo,Is Weekend,int64,"Weekend indicator: 1 = yes, 0 = no",Engineered feature
+DataCo,Late_delivery_risk,int64,"Late delivery indicator: 1 = late, 0 = not late",Target
+Logistics Disruption Archive,supplier_diversity,float64,Simulated supplier diversification score,Analytical variable
+Logistics Disruption Archive,delivery_consistency,float64,Simulated delivery reliability score,Analytical variable
+Logistics Disruption Archive,inventory_buffer,float64,Simulated inventory buffer score,Analytical variable
+Logistics Disruption Archive,chain_performance,float64,Simulated overall supply chain performance score,Outcome variable
+Logistics Disruption Archive,sector,object,Industry sector,Categorical variable
+Logistics Disruption Archive,disruption_type,object,Type of simulated disruption,Categorical variable
+Incident Classification,id,int64,Unique incident identifier,Metadata
+Incident Classification,text,object,Natural-language supply chain incident description,Model input
+Incident Classification,label,object,Human-readable risk category,Target label
+Incident Classification,label_id,int64,Numerical risk category identifier from 0 to 4,Model target
+Incident Classification,source,object,Origin of the incident description,Provenance
+Incident Classification,is_synthetic,bool,Indicates whether the scenario is artificial,Provenance
+Incident Classification,review_status,object,Human or AI-assisted label review status,Quality control

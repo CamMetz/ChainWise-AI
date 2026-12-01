@@ -1,0 +1,4 @@
+Dataset,Initial Rows,Final Rows,Initial Columns,Final Columns,Rows Removed,Retention Rate (%)
+DataCo,180519,180519,53,17,0,100.0
+Logistics Disruption Archive,2000,1000,6,6,1000,50.0
+Incident Classification,450,411,7,7,39,91.33
