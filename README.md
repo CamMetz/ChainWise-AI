@@ -76,7 +76,7 @@ ChainWise-AI/
 Clone the repository:
 
 ```bash
-git clone [GITHUB_REPOSITORY_URL]
+git clone https://github.com/CamMetz/ChainWise-AI.git
 cd ChainWise-AI
 ```
 
@@ -90,13 +90,13 @@ pip install -r requirements.txt
 
 The fine-tuned DistilBERT V3 model will be available on Hugging Face:
 
-[HUGGING_FACE_MODEL_URL]
+https://huggingface.co/TON_USERNAME/chainwise-distilbert-supply-chain-v3
 
 ## Demo
 
 The interactive Gradio application will be available here:
 
-[HUGGING_FACE_SPACE_URL]
+https://huggingface.co/TON_USERNAME/chainwise-distilbert-supply-chain-v3
 
 ## Team Contributions
 
