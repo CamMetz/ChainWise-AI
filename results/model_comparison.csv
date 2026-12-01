@@ -1,0 +1,6 @@
+Model,Accuracy,Weighted_F1
+DistilBERT_V1,0.771084,0.769436
+DistilBERT_V2,0.843373,0.837188
+DistilBERT_V3,0.879518,0.879171
+TF-IDF_Logistic_Regression,0.843373,0.844
+ChatGPT_Prompt_Baseline,1.0,1.0
