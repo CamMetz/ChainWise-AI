@@ -90,13 +90,13 @@ pip install -r requirements.txt
 
 The fine-tuned DistilBERT V3 model will be available on Hugging Face:
 
-https://huggingface.co/TON_USERNAME/chainwise-distilbert-supply-chain-v3
+https://huggingface.co/CamMetz/chainwise-distilbert-supply-chain-v3
 
 ## Demo
 
 The interactive Gradio application will be available here:
 
-https://huggingface.co/TON_USERNAME/chainwise-distilbert-supply-chain-v3
+https://huggingface.co/CamMetz/chainwise-distilbert-supply-chain-v3
 
 ## Team Contributions
 
