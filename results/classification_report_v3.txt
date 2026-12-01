@@ -1,1 +1,15 @@
+DistilBERT V3 - Classification Report
 
+Validation dataset: 83 examples
+
+                         Precision  Recall  F1-score  Support
+
+Supplier Disruption         0.84     0.89      0.86       18
+Transportation Delay        0.76     0.94      0.84       17
+Inventory Shortage          1.00     0.87      0.93       15
+Demand/Supply Disruption    0.88     1.00      0.94       15
+No Significant Risk         1.00     0.72      0.84       18
+
+Accuracy                                      0.88       83
+Macro Average                0.90     0.88      0.88       83
+Weighted Average             0.90     0.88      0.88       83
