@@ -1,0 +1,34 @@
+DistilBERT V3 - Hugging Face Inference Test
+
+Purpose:
+Verify that the model uploaded to Hugging Face can be loaded
+and used for incident classification.
+
+Results:
+
+1. Supplier Disruption
+Expected: Supplier Disruption
+Predicted: Supplier Disruption
+Confidence: 0.5399
+
+2. Transportation Delay
+Expected: Transportation Delay
+Predicted: Transportation Delay
+Confidence: 0.5064
+
+3. Inventory Shortage
+Expected: Inventory Shortage
+Predicted: Inventory Shortage
+Confidence: 0.3949
+
+4. No Significant Risk
+Expected: No Significant Risk
+Predicted: No Significant Risk
+Confidence: 0.3287
+
+Conclusion:
+The model was successfully downloaded from Hugging Face
+and returned coherent predictions for all four test examples.
+
+This is a functional smoke test, not an independent
+evaluation of model accuracy.
