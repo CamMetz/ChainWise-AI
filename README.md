@@ -118,6 +118,27 @@ https://huggingface.co/TON_USERNAME/chainwise-distilbert-supply-chain-v3
 
 Work in progress. The classification component has been fine-tuned and evaluated on a validation set. RAG integration, independent testing and final deployment are ongoing.
 
+## Incident Classification Usage
+
+The fine-tuned DistilBERT model is available on Hugging Face Hub.
+
+The classification script is located in `src/predict.py`.
+
+It returns:
+- The predicted incident category.
+- The model confidence score.
+
+Example:
+
+```python
+from src.predict import classify_incident
+
+result = classify_incident(
+    "A supplier has stopped production following a factory shutdown."
+)
+
+print(result)
+
 ## Acknowledgements
 
 This project was developed as part of an academic AI project on supply chain risk management.
