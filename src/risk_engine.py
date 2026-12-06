@@ -47,12 +47,16 @@ BASE_LEVEL = {
     "No Significant Risk": 0,
 }
 
-# Provisional values. DistilBERT V3 gives fairly flat probabilities
-# (0.33-0.54 on correct smoke-test examples), so these must be calibrated
-# on the 83-example validation set (evaluation.ipynb, section 2) and then
-# written here. Never tune them on the independent test set.
-CONFIDENCE_REVIEW = 0.45        # below this: flag for human review
-CONFIDENCE_OUT_OF_SCOPE = 0.30  # below this + no domain words: out of scope
+# Calibrated on the 83-example validation set (evaluation.ipynb, section 2b,
+# run on 6 Dec 2026). DistilBERT V3 gives flat probabilities: top-class
+# probability ranges from 0.24 to 0.60 on validation.
+# - 0.35 flags about a third of validation cases and catches half of the
+#   10 validation errors (0.40 would catch 80% but flag half of all cases).
+# - 0.25 is the lowest confidence of any correct validation prediction.
+# With only 10 validation errors these choices are approximate.
+# Never tune them on the independent test set.
+CONFIDENCE_REVIEW = 0.35        # below this: flag for human review
+CONFIDENCE_OUT_OF_SCOPE = 0.25  # below this + no domain words: out of scope
 
 # Cues that make an incident more severe.
 ESCALATORS = {
