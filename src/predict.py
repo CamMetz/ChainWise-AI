@@ -1,5 +1,6 @@
-
 from transformers import pipeline
+
+from risk_engine import assess_risk
 
 # Hugging Face model repository
 MODEL_ID = "CamMetz/chainwise-distilbert-supply-chain-v3"
@@ -13,25 +14,41 @@ classifier = pipeline(
 )
 
 
+def _check(text):
+    if not isinstance(text, str) or not text.strip():
+        raise ValueError("Please provide a non-empty incident description.")
+
+
 def classify_incident(text):
     """
     Classify a supply chain incident.
 
-    Args:
-        text (str): Incident description.
-
     Returns:
         dict: Predicted category and confidence score.
     """
-    if not isinstance(text, str) or not text.strip():
-        raise ValueError("Please provide a non-empty incident description.")
-
+    _check(text)
     result = classifier(text, truncation=True)[0]
-
     return {
         "predicted_category": result["label"],
         "confidence": round(float(result["score"]), 4)
     }
+
+
+def classify_incident_probabilities(text):
+    """Return the probability of every category, e.g. {"Supplier Disruption": 0.41, ...}."""
+    _check(text)
+    scores = classifier(text, truncation=True, top_k=None)
+    return {s["label"]: float(s["score"]) for s in scores}
+
+
+def analyse_incident(text):
+    """
+    Classification + risk level + mitigation recommendations (for the Gradio app).
+
+    Returns a dict with: category, confidence, risk_level, needs_review,
+    out_of_scope, why (list of reasons), recommendations (list of actions).
+    """
+    return assess_risk(text, classify_incident_probabilities(text)).to_dict()
 
 
 if __name__ == "__main__":
@@ -39,6 +56,5 @@ if __name__ == "__main__":
         "A key supplier has reported a production shutdown, "
         "and the next shipment may be delayed by two weeks."
     )
-
-    prediction = classify_incident(example)
-    print(prediction)
+    print(classify_incident(example))
+    print(analyse_incident(example))
