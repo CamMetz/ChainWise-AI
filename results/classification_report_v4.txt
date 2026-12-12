@@ -1,0 +1,76 @@
+ChainWise AI - DistilBERT V4 Classification Report
+
+Model: distilbert-base-uncased
+Training dataset: 453 examples
+Validation dataset: 83 examples
+Number of classes: 5
+Maximum sequence length: 256
+
+Training configuration:
+- Epochs: 4
+- Learning rate: 1e-5
+- Batch size: 8
+- Weight decay: 0.01
+- Random seed: 42
+- Best checkpoint selected using weighted F1-score
+
+Validation results:
+- Accuracy: 0.9036
+- Weighted Precision: 0.9046
+- Weighted Recall: 0.9036
+- Weighted F1-score: 0.9024
+- Correct predictions: 75/83
+
+Per-class results:
+
+Supplier Disruption:
+- Precision: 0.9444
+- Recall: 0.9444
+- F1-score: 0.9444
+- Support: 18
+
+Transportation Delay:
+- Precision: 1.0000
+- Recall: 0.9412
+- F1-score: 0.9697
+- Support: 17
+
+Inventory Shortage:
+- Precision: 0.8462
+- Recall: 0.7333
+- F1-score: 0.7857
+- Support: 15
+
+Demand/Supply Disruption:
+- Precision: 0.8824
+- Recall: 1.0000
+- F1-score: 0.9375
+- Support: 15
+
+No Significant Risk:
+- Precision: 0.8421
+- Recall: 0.8889
+- F1-score: 0.8649
+- Support: 18
+
+Confusion matrix (true labels = rows, predicted labels = columns):
+[[17, 0, 1, 0, 0],
+ [0, 16, 1, 0, 0],
+ [1, 0, 11, 0, 3],
+ [0, 0, 0, 15, 0],
+ [0, 0, 0, 2, 16]]
+
+Label mapping:
+0 = Supplier Disruption
+1 = Transportation Delay
+2 = Inventory Shortage
+3 = Demand/Supply Disruption
+4 = No Significant Risk
+
+Limitations:
+- The validation dataset contains only 83 examples.
+- The validation dataset was reused during model development and is not an independent test set.
+- Inventory Shortage remains the weakest class by F1-score.
+- The additional 125 training examples are synthetic and were manually reviewed.
+- Independent evaluation is still required before drawing conclusions about generalization.
+- Model confidence scores should not be interpreted as calibrated probabilities.
