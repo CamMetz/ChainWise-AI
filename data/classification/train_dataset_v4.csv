@@ -1,0 +1,454 @@
+id,text,label,label_id,source,is_synthetic,review_status
+429,The production store has no approved batch of the required pigment following expiry checks.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+375,"A warehouse storage area was temporarily closed for cleaning, with sufficient capacity available in another area.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+225,"The external calibration laboratory has lost accreditation, leaving our purchased instruments uncertified.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+360,A popular recipe trend has caused consumption of a specialty ingredient to outpace production throughout the market.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+407,The approved laboratory reagent producer has recalled its product after discovering an unstable formulation.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+304,The picking team cannot locate the components recorded in the system as available for this morning's builds.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+217,The store has run out of the exact model advertised as available for pickup.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+219,A tier-two chip fabricator has suspended wafer starts following contamination in its cleanroom.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+220,We cannot obtain the agreed steel sections because the contracted rolling mill is undergoing an unplanned shutdown.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+305,"Several pallets were destroyed by water entering our own storage building, reducing usable stock below commitments.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+198,We have plenty of large uniforms but no medium sizes remaining to fill the approved requisitions.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+381,All scheduled shipments arrived within their expected delivery windows.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+440,"A retailer introduced a discount without notifying production planners, and total order volumes exceed available manufacturing slots.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+354,A global shortage of raw materials has reduced market supply below industry demand.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+209,A sudden rise in energy prices has depressed demand for energy-intensive industrial products below the level assumed in production plans.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+206,"The vessel must wait for a pilot before entering the harbour, pushing back cargo discharge.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+61,Freight update: the vessel missed its scheduled berth and will wait offshore until tomorrow.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+32,An upstream manufacturer has lost its operating licence and cannot accept new orders.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+57,The vehicle transporting our temperature-controlled shipment was stopped for a lengthy roadside inspection.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+67,A security incident at the airport has temporarily stopped cargo screening and loading.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+385,The new subscription offer attracted far more customers than the company's fulfilment capacity was designed to handle.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+90,Customs inspections have extended the transit time of international shipments.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+234,Industry capacity for recycling a particular material has failed to expand at the pace required by rising demand.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+343,The container ship has been diverted to another port because its destination harbour is temporarily inaccessible.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+207,A collapsed loading ramp at the cross-dock is preventing trucks from continuing their routes.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+261,A subcontractor's measurement system has been found unreliable and the batches it manufactured cannot be certified.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+447,The distribution centre has completed the planned inventory transfer between two sites without affecting allocations.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+166,The freight operator completed its annual insurance renewal without any interruption to booked transport services.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+358,A mine operated by our ore supplier is closed while inspectors investigate a safety incident.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+369,Bookings for industrial maintenance services have surged beyond the number of jobs the network can support this season.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+392,Production capacity is being reduced following a sustained decline in customer orders.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+42,A subcontractor cannot fulfil its contract because of a labour strike at its factory.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+27,An unexpected border closure has interrupted a road shipment already in transit.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+427,The dairy cooperative has withdrawn its milk supply because its processing facility failed a health inspection.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+183,A price cut triggered more online orders than the production network can deliver within the promised period.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+435,The warehouse discovered that its entire recorded quantity of a chemical was held in empty returnable drums.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+69,"Expired reagents were removed from the laboratory storeroom, leaving too few usable kits for the week's tests.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+394,The packaging line changed over to a new format without interrupting the daily output plan.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+396,A customs hold on the finished shipment will keep it at the port past the delivery commitment.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+351,A shortage of clean reusable trays in our facility is preventing today's products from being packed.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+410,The supplier's annual compliance renewal was accepted by the regulator ahead of the deadline.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+108,The supplier is unable to fund its raw material purchases and has asked us to cancel the remaining orders.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+146,A container inspection was completed and the shipment was released on schedule.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+53,"The maintenance team has consumed the last fuse of the correct rating, delaying a scheduled internal repair.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+439,The production schedule incorporates the latest customer requirements and has been confirmed feasible by all sites.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+167,"An inventory record was assigned to the wrong product code, concealing an empty bin for the required item.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+352,The replenishment order arrived before the reserve inventory was needed.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+246,A minor delay at the loading dock was absorbed by the available scheduling buffer.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+182,A critical pump vendor has been acquired and the new owner has cancelled our manufacturing agreement.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+256,The company misjudged the mix of customer orders across its two product lines and cannot rebalance production fast enough.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+294,The inventory planning team confirmed that the expected demand increase is already covered by replenishment orders and stock on hand.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+56,The coffee processor cannot honour the contract after its drying equipment failed during harvest.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+4,The air waybill was assigned to the wrong cargo flight and the shipment needs to be rebooked.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+125,The order cannot be completed because the warehouse's stock of compatible power supplies is insufficient.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+155,Available safety stock has been exhausted and the next replenishment is not due until Friday.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+345,The charter flight has been delayed because the assigned aircraft did not arrive from its previous mission.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+411,An increase in public investment has created simultaneous demand for railway components beyond the sector's total supply capability.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+420,The maintenance storeroom has a zero balance for the seal required to repair the pump.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+245,"The shipment is ready, but the contracted haulier has no trailer available until Monday.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+365,An inventory audit revealed that several critical spare parts are unavailable.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+336,"Demand has shifted to smaller pack sizes, but the current manufacturing plan is concentrated on larger formats.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+127,An external food-packing contractor has had its sanitary certification suspended.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+87,"Customer preferences moved toward premium products, but most available industry capacity is dedicated to basic versions.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+98,An incorrect unit-of-measure conversion caused purchasing to replenish far fewer items than the warehouse actually consumed.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+132,The supermarket has enough stock of other flavours but none of the variety customers have already ordered.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+200,"A glassworks has shut its furnace down after a refractory lining failure, interrupting our bottle supply.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+267,Our contract printer misconfigured the packaging artwork and the delivered cartons are unusable.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+269,The trucking company has double-booked the only vehicle assigned to our collection.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+211,The facility ran out of cleaning wipes because its minimum inventory threshold was mistakenly disabled.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+18,"A major customer's volume forecast was revised down by 60 percent, leaving reserved production capacity unused.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+357,"Demand for office furniture fell after employers revised their workplace policies, leaving production commitments too high.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+129,The carrier consolidated two loads while maintaining all agreed delivery dates.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+141,The manufacturer has suspended production of the medical sensors pending investigation of a design defect.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+301,The trailer carrying the machines has a damaged axle and needs roadside assistance.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+276,A sudden decline in sales has created excess production across several factories.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+58,"The final box of approved washers has been issued, and the next assembly job has no material available.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+270,The sector is producing more solar panels than buyers are willing to purchase at prevailing prices.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+325,The sales forecast was updated to reflect lower demand and procurement commitments were adjusted before orders were placed.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+339,The vessel's engine requires emergency maintenance and the departure has been postponed.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+442,Customer orders are tracking the weekly forecast and the factory has sufficient capacity available.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+297,Planned road maintenance has been incorporated into the carrier's schedule and no delivery commitments have changed.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+316,The cement producer serving our construction project has taken its kiln offline after a structural fault.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+386,Forecast revisions across multiple markets indicate that global demand for copper is growing faster than available refined supply.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+33,The foundry's moulding line is down; no castings will be released this week.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+43,An approved source for circuit boards cannot replenish output because its etching equipment is damaged.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+441,The sole producer of the specialized polymer has lost the patent licence needed to manufacture it.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+85,"The contract manufacturer shipped assemblies with a missing safety feature, requiring replacement by the manufacturer.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+445,Ice has made the access road to the warehouse impassable for commercial vehicles.,Transportation Delay,1,AI-generated original scenario,True,approved
+130,The contract manufacturer announced an indefinite lockout of its workforce.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+282,A heatwave has increased regional consumption of bottled water beyond the planned supply capability.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+266,A misprinted transport label caused the pallet to be sent back to its origin depot.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+181,The vendor has moved a production task to another approved line with no change to quantity or timing.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+366,A cycle count uncovered missing pallets of detergent needed for confirmed store orders.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+80,The customer requested a later delivery date and the warehouse confirmed that the change can be accommodated without cost or stock issues.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+376,A temporary ban on night-time heavy goods traffic has interrupted the planned overnight transit.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+364,Delivery alert: the driver has reached the legal driving-time limit before reaching the customer.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+44,The product forecast assumed stable industrial activity; a widespread recession has instead reduced orders across the customer base.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+374,The contract grower confirmed that this week's harvest will meet the contracted quantity and quality requirements.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+296,A routine supplier audit identified no issues affecting production.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+382,A bridge closure has forced the carrier to take a six-hour detour.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+355,"The maker of the fire-resistant doors no longer meets the mandatory certification standard, so procurement has frozen orders.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+192,The daily stock report confirms that all reserved customer orders are fully covered.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+232,Export demand for timber has fallen suddenly while sawmills continue producing at last year's rates.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+273,Our parts room shows no available gearboxes after accounting for existing maintenance reservations.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+119,Our contracted seed supplier failed germination tests on the entire batch intended for spring planting.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+161,"A veterinary drug supplier has failed a mandatory regulatory inspection, halting deliveries from its facility.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+346,The factory has received the required tooling and completed its normal production readiness checks.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+414,Several batches received from a raw material vendor failed quality inspections.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+157,All usable toner cartridges for the packaging printer have been consumed; the storeroom has none left.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+448,An audit found that the external coating company cannot meet the required corrosion specification.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+120,"A replenishment parameter was set incorrectly, so the shelves have emptied without a new order being triggered.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+423,Manufacturers built additional capacity for a product whose addressable market has unexpectedly shrunk.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+242,The truck carrying refrigerated produce broke down halfway to the supermarket distribution hub.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+289,The main packaging supplier has filed for bankruptcy.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+103,The distributor has enough available units to cover its regular orders and the planned seasonal promotion.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+348,All open purchase orders were reviewed this morning and none require escalation or corrective action.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+321,The workshop has depleted its stock of protective masks and cannot issue the quantities requested by employees.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+258,The custom furniture hardware producer is shutting its factory for financial restructuring and will not fill current orders.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+437,Our third-party machining shop reports that its only five-axis machine is out of service.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+413,The purchasing team has confirmed that the alternative source is available if needed; the primary source is operating normally.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+312,The factory producing our labels has switched to a material that does not comply with the contract.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+35,A refrigerated vehicle passed its pre-departure temperature validation and is ready to collect the goods.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+162,"The branch adjusted shelf quantities in anticipation of a promotion, and the depot confirmed adequate replenishment.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+224,An alternative supplier was successfully qualified as part of routine contingency planning.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+152,The global market for a critical agricultural input is undersupplied following widespread reductions in production across multiple regions.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+83,A competing technology has reduced demand for the old component more quickly than predicted.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+293,The delivery dashboard shows no overdue consignments at the end of the reporting period.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+178,"The purchasing team received an early warning about possible market volatility, but current supply commitments and demand forecasts remain covered.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+280,A shipment was selected for a routine customs check and cleared before the planned onward departure.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+193,Our shipment missed its connecting feeder vessel after the first leg arrived late.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+168,An additional supplier has been added to the approved list while existing vendors continue to meet their commitments.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+419,The express parcel was routed through an overloaded sorting hub and did not make its onward connection.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+139,The barge carrying aggregates is unable to navigate a river section because water levels are too low.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+109,The distribution hub released more stock than authorized to one store and cannot cover the remaining store allocations.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+298,The vendor producing waterproof membranes is experiencing a shortage of trained technicians on its production line.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+26,A switch in preferred battery chemistry has left the industry's existing output mix poorly aligned with customer requirements.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+121,A shortage of empty containers at the inland freight terminal has postponed export collection.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+278,A cooperative supplying wool has cancelled the annual contract after a disease outbreak reduced its flock.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+144,"The electronics vendor supplied counterfeit components, forcing suspension of the purchase contract.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+165,A warehouse temperature excursion rendered the stored vaccines unusable and left too few doses for scheduled clinics.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+54,A nationwide housing slowdown has led distributors to reduce orders for building products across the market.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+317,An unusually long cold spell has pushed heating fuel consumption beyond the market's planned seasonal supply.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+406,"The freight forwarder booked the wrong departure date, leaving cargo behind at the airport.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+185,Our storage tank was drained accidentally and no usable lubricant remains for scheduled servicing.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+174,"The current sales forecast is based on a campaign that has been cancelled, so expected demand is now much lower than scheduled output.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+118,A vendor cannot provide certificates of origin required under our procurement agreement.,Supplier Disruption,0,AI-generated original scenario,True,approved
+253,The finished-goods store cannot supply the confirmed order for 40 assemblies because it has only 12 on hand.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+338,The subcontractor's welding process failed qualification and all outstanding assemblies are on hold.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+172,Several cargo flights have been cancelled due to volcanic ash in the airspace.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+5,The warehouse has fewer intact protective cases than the number of devices awaiting dispatch.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+204,A technical textile producer has rejected our specification change and will no longer manufacture the contracted fabric.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+371,The incoming component inspection identified a paperwork error that was corrected before acceptance was due.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+353,The warehouse management system briefly displayed a warning during a scheduled test; normal operations were unaffected.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+281,A minor equipment fault was resolved during the planned maintenance break and the next shift started on time.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+46,The rental depot has no serviceable spare batteries available for the equipment due to go out today.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+91,"After a stock reconciliation, the warehouse has only enough fasteners for half of today's production plan.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+428,A change in dietary preferences has reduced demand for one ingredient while increasing demand for its substitute beyond planned supply.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+72,A railway strike has interrupted freight services between distribution centres.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+361,The supplier confirmed that the revised material specification can be met within the existing contract schedule.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+287,An overnight count identified fewer usable cylinders than needed for the next scheduled operation.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+99,The vendor has missed its build schedule repeatedly and now confirms it cannot complete the outstanding purchase order.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+7,A fire alarm at the parcel hub has interrupted sorting and the dispatch deadline has passed.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+424,The carrier advised of roadworks and adjusted the departure time to preserve the agreed arrival window.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+449,"A supplier's export authorization was revoked for noncompliance at its factory, preventing further sales to us.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+45,The construction store has exhausted its stock of anchor bolts needed for the next installation stage.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+318,"The warehouse had one damaged carton, which was replaced from available stock before dispatch.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+25,The manufacturer supplying brake assemblies is refusing new purchase orders until its unpaid invoices are settled.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+398,The delivery truck is trapped behind an overturned vehicle on a rural road with no alternative route.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+150,"Manufacturing of the specialized valves is interrupted by a casting defect at the vendor, not by freight availability.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+147,An unexpected decline in exports has left the sector with substantial excess productive capacity.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+50,"A promotional campaign shifted purchases forward by two months, creating an unexpected mismatch between demand and capacity.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+177,"The packaging store issued additional materials from its reserve inventory, and all planned work was completed.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+241,The supplier completed its annual equipment servicing ahead of the scheduled restart.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+76,The delivery team revised the route to avoid a crowded street and arrived before the promised time.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+349,The air cargo handler has misplaced our pallet at the departure terminal.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+86,The flatbed carrying construction equipment cannot proceed until its oversized-load road permit is reissued.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+443,No purchase orders for the old motor design can be accepted because the vendor has scrapped its dedicated tooling.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+341,The courier reported a backlog of undelivered parcels after its local depot lost power.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+344,"The supplier's purification system failed, so it cannot release pharmaceutical ingredients for use.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+34,The approved supplier of marine bearings is stopping output while it replaces defective production equipment.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+48,"A storm warning was issued, but the freight operator confirmed the route remains open and delivery commitments are unaffected.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+421,The factory has completed a planned shutdown and resumed production according to the agreed schedule.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+173,"An internal quality inspection quarantined stored adhesive past its shelf life, leaving insufficient approved stock.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+342,"A routine safety stock review led to a small policy adjustment, with current inventory still sufficient for demand.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+277,"Demand for winter clothing collapsed during an unusually warm season, leaving manufacturing plans far above expected sales.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+264,The packaging manufacturer has broken the exclusivity agreement and withdrawn our reserved production slots.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+300,Sales of the discontinued model have dropped unexpectedly while factories are still scheduled to produce large volumes.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+254,"There is a small increase in incoming orders, and the available capacity is sufficient to absorb it.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+145,The transport route has been disrupted by a forest fire and the driver is waiting for clearance.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+184,A landslide has blocked the railway corridor carrying our bulk commodities.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+311,A contractor responsible for prefab concrete elements has gone into administration before completing our order.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+92,"The launch was delayed by the sales department, leaving a mismatch between scheduled production and the revised demand calendar.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+95,Procurement alert: the adhesive supplier has run out of a proprietary ingredient and cannot manufacture our formulation.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+391,The leased production site of a key vendor has been repossessed by its landlord.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+359,Demand for a niche replacement part has become much larger than the capacity available across the industry.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+334,"Customers are ordering compact models rather than full-size versions, leaving the planned production mix misaligned with actual demand.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+60,A delivery truck arrived slightly behind schedule without affecting customer commitments.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+291,The maker of the optical lenses has failed to complete the ordered quantities because its polishing machines are misaligned.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+126,The kit assembly station is missing several of the prepacked accessories necessary for customer orders.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+41,A punctured tyre has delayed the vehicle carrying spare parts to the service depot.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+288,A policy change caused a sudden increase in demand for low-emission buses that manufacturers cannot meet at current capacity.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+237,The small business supplying custom gaskets has entered liquidation.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+330,"Several returned items were mistakenly recorded as sellable, leaving too little good stock for dispatch.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+247,Production cannot continue because the warehouse has run out of packaging materials.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+202,"A seasonal event brought unusually large demand for food products, overwhelming the planned manufacturing schedule.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+236,The stock accuracy report meets the site's target and no order fulfilment issues are outstanding.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+73,A supplier's processing permit has expired and regulators have ordered it to stop work.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+323,The road carrier cannot cross a mountain pass because authorities have issued a weather closure.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+384,"The inventory system shows 200 units, but the physical count found only 18 and 60 are needed today.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+39,An unexpected employee absence was covered by the relief team without affecting warehouse output.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+356,Demand forecasts were revised during the monthly planning meeting and available capacity covers the updated figures.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+214,A broad reduction in fishing quotas has lowered market supply of seafood below consumption needs.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+331,"The company's expansion plan assumed continued growth, but orders have contracted for three successive months.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+326,The shipping line has rolled our booking to the following sailing because the vessel is full.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+372,A planned reduction in demand has been reflected in revised production schedules without creating excess commitments.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+380,The outsourced sewing workshop has lost half its operators and cannot complete the contracted units.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+229,The sales team promised a larger launch volume than manufacturing could support despite all contracted suppliers operating normally.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+171,The distribution centre has insufficient stock to fulfil existing customer orders.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+251,The freight forwarder corrected a booking reference before the cutoff and the shipment departed as planned.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+114,The replenishment team overlooked a low-stock notification and the picking area is now empty.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+238,"The carrier's dispatch platform is offline, and drivers are unable to receive their collection instructions.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+197,The shipping agent missed the cutoff for loading our sealed container onto the vessel.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+235,A vendor requested an administrative change to its purchase order number without changing any delivery details.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+106,The hospital's central stores cannot issue the requested quantity of disposable gowns from existing stock.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+205,"We have the merchandise ready at the dock, but the carrier failed to arrive for its collection appointment.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+138,A cargo-handling staff shortage at the airport is slowing down transfer to the connecting flight.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+239,A malfunctioning weighbridge at the border is creating long queues for commercial traffic.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+340,The remaining flour in our silo is insufficient to complete the bakery's scheduled batches.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+322,Changes in consumer preferences have caused demand for reusable containers to exceed planned output and single-use sales to fall.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+64,Emergency orders from hospitals have pushed aggregate demand for medical oxygen beyond regional production capacity.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+81,A new batch of raw material passed the incoming quality checks and was released for production.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+377,An inspection of the locomotive found a brake fault before the freight train could depart.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+329,A critical component producer cannot access its building after a boundary dispute with its landlord.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+169,A fuel shortage at a trucking depot has prevented scheduled vehicles from leaving.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+62,The forwarder has confirmed that a missed connection will add three days to the transit schedule.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+397,The national market for animal feed is experiencing a broad supply deficit after several producing regions had poor harvests.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+260,Our outsourced cold-room panel producer has experienced a boiler failure and missed its agreed production window.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+431,A customs broker submitted incomplete transit paperwork and the consignment is being held at the border.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+49,"The supplier of protective film is replacing its manufacturing process, leaving the agreed specification unavailable.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+71,There are no available rail slots until next week despite the goods being ready for dispatch.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+78,"The wholesale forecast assumed steady purchases, but buyers are delaying orders until a new tariff decision is announced.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+263,An internal transfer moved the last available stock to another branch before the current orders were picked.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+142,The factory making the elevator cables reports that its wire-drawing line cannot maintain the required diameter.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+117,"A vendor's environmental control equipment has broken down, forcing a suspension of chemical production.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+434,The company making the custom connectors has discontinued the product without a replacement.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+201,"The container terminal's gate system failed, preventing outbound trucks from collecting cargo.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+100,The spare bearing needed for the maintenance shutdown is not available in any internal warehouse.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+335,Demand for a newly approved treatment is substantially greater than the manufacturing capacity available across authorized producers.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+379,A key ingredient manufacturer is unable to operate after a local power substation failure.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+299,Our resin producer is allocating only half of the quantity it committed to last month after a reactor malfunction.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+170,A ransomware incident at the parts vendor has stopped its manufacturing execution system.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+268,The scheduled rail service was cancelled because of a shortage of freight wagons.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+115,The packaging station is unable to finish a batch because its supply of inserts has been used up.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+19,The packing team has sufficient products but no suitable cartons remaining in the internal packaging inventory.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+70,The vendor provided updated compliance certificates before the existing documents expired.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+111,A stock rotation mistake left the branch with expired items rather than sellable units.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+24,Our purchased valves were rejected because the vendor substituted an incompatible seal material without approval.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+135,Stock alert: only three cartons of sterile gloves remain against tomorrow's requirement of twenty.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+82,An unauthorized internal withdrawal depleted the material reserved for the next work order.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+107,The grocery depot has no remaining cases of a product that was already reserved for tomorrow's deliveries.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+210,The store's shelf and backroom are both empty for the product requested by a confirmed customer.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+21,The factory's internal capacity review shows sufficient headroom for the requested increase in output.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+408,A routine freight inspection found the vehicle fit for service and the driver continued as scheduled.,No Significant Risk,4,AI-generated original scenario,True,approved
+22,"A supplier moved production to an unapproved site without notifying us, preventing acceptance of its parts.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+367,Vendor email: we cannot release the connectors because the qualification samples did not pass electrical testing.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+160,"A short-lived surge in purchases ended earlier than expected, leaving scheduled output above the revised sales forecast.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+228,The carrier changed its assigned driver and confirmed the same delivery appointment.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+265,"A supplier reported a minor cosmetic issue in a sample, which was corrected before the production batch was manufactured.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+149,The carrier's backup vehicle collected the consignment within the original time slot after a routine vehicle change.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+383,"The sudden popularity of a new beverage flavour has exceeded planned bottling capacity, while the other flavours are oversupplied.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+240,We need 80 metres of cable for the installation but only 35 metres are present in our stores.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+308,A supplier's planned factory relocation is complete and qualification tests confirm uninterrupted supply.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+257,"The company's sales mix shifted toward customized products, whose production capacity is insufficient for the new demand pattern.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+233,A contract electronics assembler has misplaced the customer-owned test fixture required to build our units.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+307,The order book for wind energy components is much larger than the production capacity reserved for this year.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+395,The supplier of the aircraft fasteners has discovered cracks in its production tooling and suspended output.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+96,Several competing buyers are seeking the same limited global supply of a specialty metal.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+227,A major infrastructure program has increased demand for concrete faster than local producers can expand total output.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+65,The transport union has announced a walkout affecting collections throughout the region.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+30,The orchard under our fruit procurement agreement is quarantined because of a plant pest.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+388,The market has shifted from petrol to electric equipment faster than our production mix can accommodate.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+187,"Two large customer segments have moved their ordering peaks into the same month, overwhelming the planned capacity.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+271,"The forecast missed a rapid recovery in travel, and production of luggage cannot keep up with incoming orders.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+11,A freight booking error left no confirmed space for the shipment on this week's departure.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+113,Vendor update: the extrusion press failed overnight and replacement parts have not arrived.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+213,A planned rail timetable revision has been reviewed and the freight service still meets the customer's requested delivery date.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+223,A shortage of available industry refining capacity is constraining overall supply relative to rising consumption.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+295,The production network has sufficient spare capacity to meet the revised monthly order forecast.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+303,The clinic's supply cabinet contains no remaining test strips for the appointments already booked.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+387,"The carrier's sorting machinery jammed, leaving time-sensitive parcels at its processing centre.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+164,The company has introduced a revised order forecast and all departments have confirmed the ability to meet it.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+292,"The internal inventory system has been deducting consumption from the wrong location, masking a shortage at the active plant.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+416,Our consignment is still awaiting a refrigerated truck after the original vehicle's cooling unit failed.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+252,A global expansion in data centres has generated demand for transformers beyond current aggregate manufacturing capability.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+350,The purchasing team received confirmation that all outstanding orders will be fulfilled as agreed.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+412,The upstream quarry has ceased operations after a landslide damaged its extraction equipment.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+134,"The internal inventory count excludes missing items that were previously marked available, leaving a shortfall for customer orders.",Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+399,A stock management error has left several retail stores without essential products.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+66,The warehouse quarantined a single defective spare from surplus stock without reducing quantities available for confirmed jobs.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+438,A major retailer cancelled its national promotion and the factory's planned output now exceeds confirmed demand.,Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+244,"A cargo handling error damaged the container's lifting point, requiring transfer to another unit before departure.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+8,Purchasing received notice that the sole approved source for sterile vials is closing its plant permanently.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+23,A rail signalling outage has halted the freight train between two terminals.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+47,Traffic restrictions during a public event have prevented access to several scheduled delivery addresses.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+143,A crane operator walkout has left loaded vessels waiting for discharge at the destination port.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+68,The warehouse completed its cycle count and all discrepancies were reconciled without affecting available stock.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+116,"A new export market opened unexpectedly, doubling projected orders for a product with limited production capacity.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+215,"A supplier's insurance provider has withdrawn coverage, and the factory has consequently ceased operations.",Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+102,A broken crane at the unloading terminal has extended the vessel's turnaround time.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+12,"The goods were picked, packed and dispatched within the scheduled processing window.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+286,Containers are waiting at the port because of congestion.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+212,The truck was denied access to the city during a temporary heavy-vehicle restriction.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+249,"The warehouse team replaced a faulty scanner using an available spare, with no interruption to picking.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+52,A mechanical failure has grounded the aircraft carrying urgent components.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+128,"The company expected customers to replace their devices annually, but replacement cycles have lengthened and planned output is excessive.",Demand/Supply Disruption,3,AI-generated original scenario,True,ai_reviewed
+284,Our supplier sent the wrong grade of alloy; the delivered material cannot be used in the intended assembly.,Supplier Disruption,0,AI-generated original scenario,True,ai_reviewed
+274,"A road freight checkpoint has been closed for maintenance, diverting trucks to a congested crossing.",Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+403,A customs documentation review was completed in advance and no corrections were required.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+188,The haulier's scheduled collection was cancelled when its replacement driver became unavailable.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+94,The distribution centre has insufficient unallocated units after releasing a large internal reservation.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+74,The fulfilment centre cannot complete orders requiring a particular colour because that variant is out of stock.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+368,We cannot assemble the scheduled kits because the picking bins for a required screw are empty.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+425,Air traffic restrictions have cancelled the cargo flight booked for tonight.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+283,The shipment is stuck at a ferry terminal because the booked crossing was cancelled.,Transportation Delay,1,AI-generated original scenario,True,ai_reviewed
+402,A security drill at the cargo terminal was completed before the booked trucks arrived.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+221,The spare-parts cabinet contains only obsolete versions of the sensor required for repair.,Inventory Shortage,2,AI-generated original scenario,True,ai_reviewed
+59,"The port authority announced an exercise outside the vessel's scheduled arrival window, with no expected impact on cargo movements.",No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+415,An inventory alert was investigated and traced to a test transaction rather than a physical shortage.,No Significant Risk,4,AI-generated original scenario,True,ai_reviewed
+V4_SUP_001,Our sole supplier has invoked the force majeure clause and suspended all deliveries.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_002,"Dear Procurement Team, we regret to inform you that our factory will no longer supply the agreed components.",Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_003,The supplier has announced the termination of its contract and will stop fulfilling outstanding orders.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_004,URGENT: The main vendor has ceased production following a serious equipment failure.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_005,A supplier has entered insolvency proceedings and cannot guarantee future deliveries.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_006,The manufacturer has formally notified us that its production facility will remain closed indefinitely.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_007,Please note that the supplier is unable to honour the quantities specified in the current purchase agreement.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_008,The vendor has withdrawn from the supply agreement with immediate effect.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_009,Our component supplier has declared force majeure due to a major incident at its production site.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_010,The supplier confirmed that all upcoming shipments are suspended until further notice.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_011,"Following a legal dispute, the manufacturer has terminated our supply contract.",Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_012,Email from procurement: the supplier can no longer provide the materials required under our agreement.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_013,The only qualified supplier has shut down its production line and has no confirmed restart date.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_014,A key vendor has announced that it will discontinue the product supplied to our company.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_015,The supplier has notified us of a prolonged strike affecting its own manufacturing operations.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_016,We have received formal notice that the supplier is suspending deliveries because of financial difficulties.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_017,The manufacturer has lost its operating licence and cannot continue supplying our components.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_018,"The supplier's factory suffered major damage, preventing it from fulfilling our purchase orders.",Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_019,Our contracted supplier has cancelled all remaining deliveries after declaring bankruptcy.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_020,The vendor has informed us that it cannot meet its contractual supply obligations.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_021,Notice to customers: production at our supplier's facility has been suspended following a regulatory order.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_022,The supplier has unexpectedly withdrawn its commitment to deliver the materials next month.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_023,Procurement alert: our main supplier is facing insolvency and may cease operations.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_024,The manufacturer has announced the permanent closure of the plant producing our specialised components.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_025,The supplier has issued a formal notice of breach and will no longer fulfil the contract.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_026,A fire at the supplier's production facility has stopped manufacturing of the parts we purchase.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_027,Our vendor has confirmed that it is ending the supply relationship earlier than agreed.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_028,The supplier has suspended operations after its workforce began an extended industrial strike.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_029,We were informed by the supplier that its production capacity is unavailable due to a major breakdown.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_SUP_030,The supplier's legal notice confirms that deliveries under our agreement will cease immediately.,Supplier Disruption,0,synthetic_v4,True,reviewed
+V4_TRANS_001,The carrier has notified us that the shipment will arrive three days later than planned.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_002,URGENT: The delivery truck broke down on the motorway and the goods are delayed.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_003,Our freight forwarder reports that the container is still waiting for customs clearance.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_004,"Dear Logistics Team, the vessel carrying our order has missed its scheduled arrival date.",Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_005,"A road closure has forced the carrier to take a longer route, delaying the delivery.",Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_006,The transport company has informed us that a shortage of available drivers is delaying shipments.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_007,The shipment is stuck at the port due to congestion and has not yet been loaded.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_008,The courier has confirmed that the parcel will not reach our warehouse by the agreed date.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_009,A rail service disruption has delayed the arrival of several containers.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_010,The carrier's tracking system shows that our shipment has been held at a transit hub.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_011,Delivery update: severe weather has slowed the transport of our goods.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_012,The truck carrying the order was redirected following an accident on the main route.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_013,"Our logistics provider has cancelled today's collection, postponing the dispatch until tomorrow.",Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_014,"Customs inspections are taking longer than expected, delaying the release of our imported materials.",Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_015,The transport operator has reported a temporary shortage of vehicles for scheduled deliveries.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_016,The container vessel has been delayed and the revised estimated arrival date is next week.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_017,A technical issue at the distribution terminal has interrupted outbound shipments.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_018,The carrier has missed the agreed collection slot and the order will arrive later than planned.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_019,The delivery is delayed because the transport company assigned the wrong vehicle.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_TRANS_020,A strike affecting port operations has postponed the arrival of our incoming shipment.,Transportation Delay,1,synthetic_v4,True,reviewed
+V4_INV_001,The warehouse has run out of the components needed for next week's production.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_002,Our inventory level is too low to fulfil all confirmed customer orders.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_003,URGENT: The distribution centre has no remaining units of the most requested product.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_004,A stock count revealed that several essential spare parts are unavailable.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_005,We have insufficient raw materials in storage to maintain the current production schedule.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_006,The available stock of packaging materials will not cover the orders due this month.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_007,The warehouse inventory has fallen below the minimum safety stock level.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_008,Our system shows zero available units for a component required by the assembly line.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_009,The company cannot fulfil an order because the required product is out of stock.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_010,A stock discrepancy has revealed fewer units than recorded in the inventory system.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_011,The remaining stock of a critical component will be exhausted before the next replenishment.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_012,Several product lines are unavailable because the warehouse has insufficient quantities.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_013,The production team has reported a shortage of essential materials already stored in the warehouse.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_014,Available inventory is not sufficient to meet the demand from confirmed orders.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_015,A delayed stock replenishment has left the warehouse without enough units for current operations.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_016,The warehouse manager has reported that the safety stock of essential components has been depleted.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_017,"We have only a small quantity of the required material left, and it will not cover planned production.",Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_018,The company has insufficient finished goods available to fulfil its outstanding orders.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_019,A counting error has caused the inventory records to overstate the actual stock available.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_INV_020,The warehouse cannot allocate enough units to all customer orders because stock is depleted.,Inventory Shortage,2,synthetic_v4,True,reviewed
+V4_DS_001,A global shortage of semiconductors is affecting manufacturers across several countries.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_002,A sudden recession has reduced customer demand across the entire automotive market.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_003,The closure of a major competitor has shifted demand towards our products.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_004,Rising energy prices are forcing manufacturers across the industry to reduce production.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_005,A worldwide shortage of raw materials is affecting multiple industries.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_006,Demand for medical equipment has increased sharply following a public health emergency.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_007,Economic uncertainty is causing customers across the market to postpone major purchases.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_008,Several manufacturers are struggling to obtain the same essential raw material because of a global shortage.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_009,A new trade restriction is disrupting the availability of key materials across the industry.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_010,The market is experiencing a sharp fall in demand following a change in consumer behaviour.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_011,A geopolitical crisis has disrupted the global availability of industrial metals.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_012,The unexpected closure of a large competitor has changed supply and demand conditions in the sector.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_013,Industry-wide production capacity is insufficient to meet the recent increase in market demand.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_014,A worldwide oversupply of finished goods has pushed market prices down significantly.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_015,A major economic downturn is reducing orders across several customer industries.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_016,"Demand for our product category has doubled, while overall industry capacity remains unchanged.",Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_017,New environmental regulations are reducing the availability of a raw material used by manufacturers worldwide.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_018,A global energy crisis is affecting industrial production capacity across several regions.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_019,"Consumer demand has shifted towards a different product category, leaving the market with excess stock.",Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_020,A shortage of agricultural commodities is affecting food manufacturers across the region.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_021,International trade tensions are disrupting the availability of materials from several countries.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_022,A rapid expansion in the construction sector has created widespread demand for steel and cement.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_023,The global market is facing excess production capacity after demand declined unexpectedly.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_024,A financial crisis has caused several major customers to reduce their purchasing volumes.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_025,Multiple manufacturers are reducing output because a key raw material is scarce worldwide.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_026,A sudden change in market preferences has caused demand for our product range to fall sharply.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_027,Industry-wide capacity constraints are preventing manufacturers from responding to rising orders.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_028,An economic slowdown across Europe is reducing demand for industrial equipment.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_029,A worldwide shortage of electronic components is affecting production plans across the technology sector.,Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_DS_030,"A major competitor has exited the market, creating a significant shift in industry demand.",Demand/Supply Disruption,3,synthetic_v4,True,reviewed
+V4_NSR_001,"The delivery truck broke down, but a replacement vehicle arrived and the shipment reached us on schedule.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_002,"The carrier reported a short delay, but the goods arrived within the agreed delivery window.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_003,A shipment was briefly held at the port and has since been released without affecting production.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_004,The supplier confirmed that all outstanding orders will be delivered as originally planned.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_005,A minor transport issue was resolved before the scheduled dispatch date.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_006,The warehouse has sufficient safety stock to cover operations despite a delayed replenishment.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_007,"The delivery was postponed by one day, but no customer orders were affected.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_008,"A road closure required an alternative route, and the truck arrived at the warehouse on time.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_009,"The carrier's tracking system showed an incorrect status, but the shipment was delivered as scheduled.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_010,A temporary issue at the distribution centre has been resolved without interrupting outbound deliveries.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_011,"The supplier experienced a brief production interruption, but existing inventory is sufficient and all orders remain on schedule.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_012,"A replacement shipment was arranged immediately, preventing any impact on production.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_013,The expected delivery date has not changed despite the transport company's earlier warning.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_014,"A customs inspection caused a short hold, but the materials were cleared before they were needed.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_015,"The carrier cancelled the original collection, but another vehicle collected the goods on the same day.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_016,The warehouse confirmed that available inventory is sufficient to fulfil all current customer orders.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_017,"A minor stock discrepancy was corrected, and the physical inventory matches the recorded quantities.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_018,The supplier has confirmed that the reported issue will not affect the agreed delivery quantities.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_019,"A temporary shortage of drivers was resolved, and all scheduled shipments are proceeding normally.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_020,"The shipment was delayed overnight, but the production schedule has enough flexibility to absorb the change.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_021,"An alternative transport provider has been arranged, with no change to the delivery date.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_022,"The reported equipment failure was repaired, and normal warehouse operations have resumed.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_023,Customer orders remain unaffected because the company has sufficient finished goods in stock.,No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_024,"The carrier initially reported a possible delay, but the latest update confirms on-time arrival.",No Significant Risk,4,synthetic_v4,True,reviewed
+V4_NSR_025,"A brief disruption was resolved using the existing contingency plan, with no interruption to business operations.",No Significant Risk,4,synthetic_v4,True,reviewed
