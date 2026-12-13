@@ -6,3 +6,8 @@ pandas
 numpy
 evaluate
 accelerate
+sentence-transformers
+faiss-cpu
+pymupdf
+requests
+huggingface_hub
