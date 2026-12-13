@@ -1,0 +1,6 @@
+# Extra libraries for the RAG module (add these lines to the main requirements.txt)
+sentence-transformers
+faiss-cpu
+pymupdf
+requests
+huggingface_hub
