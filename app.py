@@ -14,6 +14,14 @@ starts and the "About / module status" panel says what is not connected.
 import os
 from functools import lru_cache
 
+# ZeroGPU (Hugging Face Spaces): `spaces` must be imported before torch.
+# Locally the package is absent and everything runs on CPU as before.
+try:
+    import spaces
+except ImportError:
+    spaces = None
+ON_ZEROGPU = spaces is not None and bool(os.getenv("SPACES_ZERO_GPU"))
+
 import gradio as gr
 
 # ---------------------------------------------------------------------------
@@ -85,7 +93,26 @@ try:
     ask_rag = _rag.ask_rag
     _rag_for_category = getattr(_rag, "rag_for_category", None)
     RAG_READY = _rag.INDEX_FILE.exists() and _rag.CHUNKS_CSV.exists()
-    RAG_SOURCE = (f"`rag/rag.py` (LLM backend: {_rag.LLM_BACKEND}, model: {_rag.LLM_MODEL})"
+
+    # On a ZeroGPU Space: load the language model once at startup, put it on
+    # the GPU, and run only the text generation inside a GPU slot.
+    _device_note = "CPU"
+    if RAG_READY and ON_ZEROGPU and _rag.LLM_BACKEND == "local":
+        try:
+            # The retrieval model must stay on CPU: on ZeroGPU, CUDA looks
+            # available everywhere, but may only be used inside @spaces.GPU.
+            from sentence_transformers import SentenceTransformer
+            _emb = SentenceTransformer(_rag._config()["embedding_model"], device="cpu")
+            _rag._embedder = lambda: _emb
+
+            _tok, _llm = _rag._local_llm()
+            _llm.to("cuda")
+            _rag._generate = spaces.GPU(duration=60)(_rag._generate)
+            _device_note = "ZeroGPU"
+        except Exception as _gpu_err:
+            _device_note = f"CPU (ZeroGPU setup failed: {_gpu_err})"
+
+    RAG_SOURCE = (f"`rag/rag.py` (LLM: {_rag.LLM_MODEL}, {_rag.LLM_BACKEND} backend, {_device_note})"
                   if RAG_READY else "`rag/rag.py` found, but index.faiss or chunks.csv is missing")
 except Exception as _rag_err:
     _rag_for_category = None
@@ -216,7 +243,8 @@ with gr.Blocks(title="ChainWise AI") as demo:
             with gr.Column(scale=3):
                 incident = gr.Textbox(lines=4, label="Incident description",
                                       placeholder="A key supplier has reported a production shutdown...")
-                use_rag = gr.Checkbox(value=True, label="Add documented mitigation ideas (RAG) — can take up to ~1 min")
+                use_rag = gr.Checkbox(value=True, label="Add documented mitigation ideas (RAG)"
+                                      + ("" if ON_ZEROGPU else " — can take up to ~1 min"))
                 btn_cls = gr.Button("Analyse incident", variant="primary")
                 gr.Examples(
                     examples=[
@@ -244,7 +272,9 @@ with gr.Blocks(title="ChainWise AI") as demo:
     with gr.Tab("2. Ask the Supply Chain Assistant"):
         gr.Markdown("Ask questions about supply chain risks and mitigation strategies. "
                     "Answers come only from 30 public reports (OECD, World Bank, UNCTAD, "
-                    "European Commission…) and cite their sources. _An answer can take 20–60 seconds._")
+                    "European Commission…) and cite their sources. "
+                    + ("_An answer usually takes a few seconds._" if ON_ZEROGPU
+                       else "_An answer can take 20–60 seconds._"))
         question = gr.Textbox(lines=2, label="Question",
                               placeholder="What strategies can companies use to reduce transportation delays?")
         btn_rag = gr.Button("Ask", variant="primary")
