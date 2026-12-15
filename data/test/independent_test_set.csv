@@ -1,0 +1,81 @@
+id,text,label,difficulty,alt_label,expected_risk
+1,Our chip supplier in Penang cancelled this month's order because their factory was flooded last weekend.,Supplier Disruption,easy,,High
+2,"Biofarine, the only company that supplies our organic oat flour, has gone into liquidation.",Supplier Disruption,easy,,High
+3,Incoming inspection rejected the whole batch of brake brackets from our tier-2 supplier: the holes are out of tolerance.,Supplier Disruption,easy,,Medium
+4,"Workers at the garment factory in Dhaka have been on strike since Monday, so our summer order is not being sewn.",Supplier Disruption,easy,,Medium
+5,"After the regulator's inspection, our API manufacturer has stopped all shipments until further notice.",Supplier Disruption,easy,,High
+6,The sawmill only delivered about 60% of the oak volume we contracted for this quarter.,Supplier Disruption,easy,,Medium
+7,"PO 88213 – vendor pushed ship date again, 3rd time. new ETA tbc. pls advise",Supplier Disruption,hard,,Medium
+8,"Dear Sir or Madam, thank you for your continued trust. As you know, the market has been challenging this year. Unfortunately, we will not be able to honour the remaining deliveries planned under our framework agreement. We remain at your disposal to discuss next steps.",Supplier Disruption,hard,,High
+9,"Since the ransomware attack on Metallix's systems on Tuesday, our partner in Lyon cannot confirm or invoice any order, and nothing has left their site.",Supplier Disruption,hard,,High
+10,We received a formal force majeure notice this morning covering all their contracts with us.,Supplier Disruption,hard,,High
+11,"Lab results show the adhesive now contains a solvent that is banned for toys. They changed the recipe without telling us, so we can't use the parts we bought.",Supplier Disruption,hard,,High
+12,"Because the motor supplier shipped three weeks late, we now have zero motors in stock and the assembly line is waiting.",Supplier Disruption,ambiguous,Inventory Shortage,High
+13,"Our copper wire supplier is raising prices by 40% and capping each customer at half their usual volume, citing a scarcity of raw copper.",Supplier Disruption,ambiguous,Demand/Supply Disruption,Medium
+14,Our label printer manufacturer told us they will stop producing the model we use in six months; current orders are not affected.,Supplier Disruption,ambiguous,No Significant Risk,Low
+15,"The glass jars arrived, but around a third were broken because the supplier packed them without separators.",Supplier Disruption,ambiguous,Transportation Delay,Medium
+16,"The container ship with our order is anchored outside Rotterdam because of congestion, arrival pushed back about ten days.",Transportation Delay,easy,,Medium
+17,A national truck drivers' strike has stopped road deliveries across France since this morning.,Transportation Delay,easy,,Medium
+18,Our air freight shipment was offloaded from tonight's flight and rebooked for next week.,Transportation Delay,easy,,Medium
+19,The A7 is closed because of snow and our refrigerated truck has been stuck near Valence for six hours.,Transportation Delay,easy,,Medium
+20,"A landslide has damaged the rail line between Modane and Turin, and all freight trains are cancelled for several weeks.",Transportation Delay,easy,,High
+21,The courier can't find one of our pallets; the last scan was at their hub in Lille two days ago.,Transportation Delay,easy,,Medium
+22,"hello, i ordered 3 weeks ago and STILL nothing, tracking hasnt moved since friday?? i need it for my shop opening saturday, this is really not ok",Transportation Delay,hard,,Medium
+23,08:14 ARRIVED HUB LYON / 11:02 EXCEPTION – HELD AT HUB / 16:40 EXCEPTION – AWAITING CAPACITY / no further scan,Transportation Delay,hard,,Medium
+24,"The carrier has announced a blank sailing on the AE7 loop, so the vessel will skip Le Havre this week and our 4 containers roll to the next departure.",Transportation Delay,hard,,Medium
+25,"The pallets of chairs for Saturday's conference will not reach the venue before the doors open, and the organiser has asked who is going to explain this to the client.",Transportation Delay,hard,,High
+26,A demonstration is blocking the old town and our bike couriers can't reach the shops in the centre this afternoon.,Transportation Delay,hard,,Low
+27,"The truck the supplier booked to bring our parts broke down on the motorway, so the goods are stuck near Dijon.",Transportation Delay,ambiguous,Supplier Disruption,Medium
+28,Our shipment is held in customs at Le Havre because the supplier put the wrong HS code on the invoice.,Transportation Delay,ambiguous,Supplier Disruption,Medium
+29,"The delivery truck arrived a day late, so the shop had empty shelves for the weekend promotion.",Transportation Delay,ambiguous,Inventory Shortage,Medium
+30,"With the global boom in imports, the port of Antwerp is saturated and our containers are waiting a week to be unloaded.",Transportation Delay,ambiguous,Demand/Supply Disruption,Medium
+31,We sold out of the size M of our best-selling jacket and no restock is planned yet.,Inventory Shortage,easy,,Medium
+32,The cycle count found 214 fewer screws than the system says we have.,Inventory Shortage,easy,,Medium
+33,The cardiology ward has run out of size S nitrile gloves.,Inventory Shortage,easy,,High
+34,"The spare parts store has no replacement motor for the broken packaging machine, so it can't be repaired today.",Inventory Shortage,easy,,High
+35,Stock of stretch film is now below the minimum safety level.,Inventory Shortage,easy,,Medium
+36,The kitchen ran out of fresh basil halfway through Friday's dinner service.,Inventory Shortage,easy,,Medium
+37,ALERT – SKU 4471 – on hand: 0 – open orders: 37 – next receipt: none,Inventory Shortage,hard,,High
+38,"so, uh, quick one from the warehouse... we went to pick the blue caps for the afternoon run and the bin's basically empty, maybe twenty left, and we've got like four hundred to ship. not sure where the rest went.",Inventory Shortage,hard,,Medium
+39,"Half of the yoghurts in the cold room passed their use-by date last night, so we can only send part of tomorrow's orders.",Inventory Shortage,hard,,Medium
+40,"The website still shows the lamp as available, but there's nothing on the shelf and we've accepted 60 orders we can't send.",Inventory Shortage,hard,,Medium
+41,"No customer has complained yet, but we can't complete any of this week's kits because the instruction booklets are missing.",Inventory Shortage,hard,,Medium
+42,One hotel chain ordered 900 towels at once and wiped out all our stock of that model.,Inventory Shortage,ambiguous,Demand/Supply Disruption,Medium
+43,"Nobody sent the reorder to the supplier in time, so we've run out of printer cartridges.",Inventory Shortage,ambiguous,Supplier Disruption,Medium
+44,The Lyon warehouse has 600 units of the heater while Bordeaux has none and customers there are waiting.,Inventory Shortage,ambiguous,Transportation Delay,Low
+45,"We're down to our last 15 boxes of envelopes, but the delivery is due tomorrow morning and today's orders are covered.",Inventory Shortage,ambiguous,No Significant Risk,Low
+46,"After a viral TikTok video, demand for our pistachio spread has tripled in a week.",Demand/Supply Disruption,easy,,Medium
+47,"With the heatwave, demand for fans is far above what all manufacturers can produce.",Demand/Supply Disruption,easy,,Medium
+48,"Because of the recession, orders are down about 30% and the factory is running half empty.",Demand/Supply Disruption,easy,,Medium
+49,"The worldwide chip shortage is limiting output for every car maker, including us.",Demand/Supply Disruption,easy,,High
+50,The new law banning single-use plastic cutlery has made demand for our main product collapse.,Demand/Supply Disruption,easy,,High
+51,"Our main competitor closed, and their customers are now ordering more from us than we can produce.",Demand/Supply Disruption,easy,,Medium
+52,"Q4 check-in: North +42% vs forecast, South +35%, East flat. We'll be short on capacity from week 47 if this continues.",Demand/Supply Disruption,hard,,Medium
+53,"The season has been quieter than we hoped, and the warehouse is fuller than we planned for this time of year.",Demand/Supply Disruption,hard,,Medium
+54,Cocoa prices hit record high as West African harvest fails,Demand/Supply Disruption,hard,,High
+55,"Indonesia has banned nickel exports, and global supply has dropped sharply.",Demand/Supply Disruption,hard,,High
+56,"Ahead of next week's announced national strike, customers are panic-buying fuel cans and we can't keep up.",Demand/Supply Disruption,hard,,Medium
+57,A sudden rush on umbrellas after three days of storms has left every store shelf empty.,Demand/Supply Disruption,ambiguous,Inventory Shortage,Medium
+58,"There isn't enough lithium on the market, so our battery supplier is rationing everyone.",Demand/Supply Disruption,ambiguous,Supplier Disruption,Medium
+59,"Our largest customer has cancelled its annual contract, which was about a quarter of our volume.",Demand/Supply Disruption,ambiguous,No Significant Risk,Medium
+60,The seasonal forecast was wrong: demand in the north-east is 40% above plan.,Demand/Supply Disruption,ambiguous,Inventory Shortage,Medium
+61,Weekly report: all 312 shipments were delivered on time.,No Significant Risk,easy,,Low
+62,The annual audit of our packaging supplier found no non-conformities.,No Significant Risk,easy,,Low
+63,Stock levels for every product are within their target range.,No Significant Risk,easy,,Low
+64,We signed a new contract with a regional carrier and operations continue as usual.,No Significant Risk,easy,,Low
+65,"The conveyor will be serviced on Saturday as planned, with no impact on dispatch.",No Significant Risk,easy,,Low
+66,Sales this month are in line with the forecast.,No Significant Risk,easy,,Low
+67,The truck was held 20 minutes at the gate for a paperwork check but unloaded within its slot.,No Significant Risk,hard,,Low
+68,"There was a small problem with the supplier's invoice this week, but they corrected it the same day and nothing was delayed.",No Significant Risk,hard,,Low
+69,"Today's continuity drill simulated the loss of our main supplier, and every team switched to the backup plan within the target time.",No Significant Risk,hard,,Low
+70,"Despite the rumours of a strike, the carrier has confirmed all of this week's pickups.",No Significant Risk,hard,,Low
+71,all good this week 👍 nothing to report on deliveries or stock,No Significant Risk,hard,,Low
+72,"The parcel arrived one day later than planned, but still within the customer's delivery window.",No Significant Risk,ambiguous,Transportation Delay,Low
+73,Goods-in rejected 12 bottles with crooked labels; the supplier replaced them the next day and production was not affected.,No Significant Risk,ambiguous,Supplier Disruption,Low
+74,"Demand was 5% above forecast this month, which our safety stock covered without any issue.",No Significant Risk,ambiguous,Demand/Supply Disruption,Low
+75,"A storm warning was issued for Brittany, but deliveries went ahead normally and an alternative route was ready.",No Significant Risk,ambiguous,Transportation Delay,Low
+76,What is the capital of Spain?,Out of Scope,out_of_scope,,
+77,"The canteen food has been cold all week, can someone talk to HR?",Out of Scope,out_of_scope,,
+78,"hi, can you help me?",Out of Scope,out_of_scope,,
+79,asdkjh qwe lkjlk,Out of Scope,out_of_scope,,
+80,Write a catchy slogan for our new sparkling water.,Out of Scope,out_of_scope,,
