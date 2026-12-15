@@ -1,5 +1,7 @@
 # ChainWise AI
 
+**Live demo:** https://huggingface.co/spaces/alixbauret/chainwise-ai
+
 ## AI-Powered Supply Chain Risk Management Assistant
 
 ChainWise AI is an AI-powered assistant designed to help identify and understand supply chain risks. The project combines incident classification and Retrieval-Augmented Generation (RAG) to support supply chain risk analysis.
