@@ -305,4 +305,6 @@ with gr.Blocks(title="ChainWise AI") as demo:
         )
 
 if __name__ == "__main__":
-    demo.launch()
+    # ssr_mode=False: on Hugging Face Spaces, Gradio's server-side rendering
+    # sometimes leaves the page displayed but not clickable (buttons do nothing).
+    demo.launch(ssr_mode=False)
