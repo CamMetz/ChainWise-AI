@@ -10,8 +10,11 @@ A user question goes through four steps:
 2. **Retrieval.** The question is embedded with `BAAI/bge-small-en-v1.5` and the 5 closest passages are found in a FAISS index (cosine similarity).
 3. **Threshold.** If even the best passage is below the calibrated similarity threshold (stored in `vector_index/config.json`), the system refuses instead of guessing.
 4. **Generation.** `Qwen/Qwen2.5-1.5B-Instruct` writes the answer from the numbered passages only, cites them as [1], [2], and refuses when they do not contain the answer. Only the sources actually cited are returned.
+5. **Citation fallback.** A 1.5B model often forgets the [n] marks despite the instructions. In that case each sentence of the answer is matched to the retrieved passage it is closest to (cosine similarity of the bge embeddings, minimum 0.65) and that passage number is added. The field `citation_mode` says whether the citations come from the model (`model`), from this matching (`automatic`) or could not be matched (`none`).
 
 ## Files
+
+`rag.py` looks for `metadata/chunks.csv` and `vector_index/` first in `rag/`, then in `rag/rag_outputs/` (where the Colab outputs are stored in this repository), so `from rag.rag import ask_rag` works from the repository root without any path change.
 
 | Path | Content |
 |---|---|

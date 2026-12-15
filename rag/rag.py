@@ -33,15 +33,30 @@ from pathlib import Path
 import pandas as pd
 
 RAG_DIR = Path(__file__).resolve().parent
-CHUNKS_CSV = RAG_DIR / "metadata" / "chunks.csv"
-INDEX_FILE = RAG_DIR / "vector_index" / "index.faiss"
-CONFIG_FILE = RAG_DIR / "vector_index" / "config.json"
+
+
+def _find(*parts: str) -> Path:
+    """Look for a knowledge-base file in rag/ first, then in rag/rag_outputs/
+    (where the files from the Colab zip were uploaded)."""
+    for base in (RAG_DIR, RAG_DIR / "rag_outputs"):
+        path = base.joinpath(*parts)
+        if path.exists():
+            return path
+    return RAG_DIR.joinpath(*parts)
+
+
+CHUNKS_CSV = _find("metadata", "chunks.csv")
+INDEX_FILE = _find("vector_index", "index.faiss")
+CONFIG_FILE = _find("vector_index", "config.json")
 
 LLM_BACKEND = os.getenv("RAG_LLM_BACKEND", "local")
 LLM_MODEL = os.getenv("RAG_LLM_MODEL", "Qwen/Qwen2.5-1.5B-Instruct")
 TOP_K = int(os.getenv("RAG_TOP_K", "5"))
 DEFAULT_THRESHOLD = 0.55   # replaced by the calibrated value in config.json
 MAX_NEW_TOKENS = 300
+# Minimum similarity between a sentence of the answer and a passage for the
+# automatic citation fallback to attach that passage to the sentence.
+MIN_CITATION_SIM = 0.65
 
 REFUSAL = ("The available documents do not contain enough information to "
            "answer this question.")
@@ -64,12 +79,20 @@ SYSTEM_PROMPT = (
     "You are ChainWise AI, an assistant for supply chain risk management.\n"
     "Rules:\n"
     "1. Answer ONLY with information found in the numbered passages.\n"
-    "2. After each sentence, cite the passage(s) it comes from, like [1] or [2][4].\n"
+    "2. EVERY sentence MUST end with the number of the passage it comes from, "
+    "in square brackets, like [1] or [2][4]. A sentence without a citation is "
+    "not allowed.\n"
     "3. Do not use outside knowledge and do not invent facts, numbers or sources.\n"
     "4. If the passages do not answer the question, or the question asks to "
     "predict a specific future event, reply exactly: " + REFUSAL + "\n"
-    "5. Keep the answer under 150 words, in plain English."
+    "5. Write 2 to 5 short sentences in plain English.\n\n"
+    "Example of the required format:\n"
+    "Question: How can firms limit the impact of a port closure?\n"
+    "Answer: Firms can reroute shipments through alternative ports [2]. "
+    "Holding extra safety stock gives time to adjust [1][3]."
 )
+CITATION_REMINDER = ("Answer now. Remember: end EVERY sentence with its passage "
+                     "number in square brackets, e.g. [1].")
 
 
 # --------------------------------------------------------------------------
@@ -154,7 +177,8 @@ def build_messages(question: str, hits: pd.DataFrame) -> list[dict]:
     blocks = []
     for n, h in enumerate(hits.itertuples(), start=1):
         blocks.append(f"[{n}] ({h.organisation}, {h.year}, p. {h.page}) {h.text}")
-    user = "Passages:\n\n" + "\n\n".join(blocks) + f"\n\nQuestion: {question}\nAnswer:"
+    user = ("Passages:\n\n" + "\n\n".join(blocks)
+            + f"\n\nQuestion: {question}\n{CITATION_REMINDER}\nAnswer:")
     return [{"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": user}]
 
@@ -163,6 +187,31 @@ def _source(n: int, h) -> dict:
     return {"n": n, "title": h.title, "organisation": h.organisation,
             "year": int(h.year), "page": int(h.page), "url": h.url,
             "score": round(float(h.score), 3)}
+
+
+def add_citations(answer: str, hits: pd.DataFrame, min_sim: float = MIN_CITATION_SIM):
+    """Fallback when the model forgets to cite: attach to each sentence the
+    retrieved passage it is closest to (cosine similarity of embeddings).
+    Sentences that match no passage closely enough stay without a citation."""
+    sentences = [x for x in re.split(r"(?<=[.!?])\s+", answer.strip()) if x]
+    if not sentences:
+        return answer, []
+    emb = _embedder()
+    s_vec = emb.encode(sentences, normalize_embeddings=True)
+    p_vec = emb.encode(hits["text"].tolist(), normalize_embeddings=True)
+    sims = s_vec @ p_vec.T
+    out, used = [], set()
+    for sentence, row in zip(sentences, sims):
+        j = int(row.argmax())
+        if float(row[j]) >= min_sim:
+            mark = f" [{j + 1}]"
+            if sentence[-1] in ".!?":
+                sentence = sentence[:-1].rstrip() + mark + sentence[-1]
+            else:
+                sentence += mark
+            used.add(j + 1)
+        out.append(sentence)
+    return " ".join(out), sorted(used)
 
 
 def format_sources(sources: list[dict]) -> str:
@@ -177,7 +226,9 @@ def format_sources(sources: list[dict]) -> str:
 def ask_rag(question: str, k: int = TOP_K) -> dict:
     """Answer a question from the knowledge base, with citations.
 
-    Returns {"answer", "sources", "refused", "reason", "top_score"}.
+    Returns {"answer", "sources", "refused", "reason", "top_score"} and, for
+    answered questions, "citation_mode": "model" (the LLM cited), "automatic"
+    (citations added by sentence-passage similarity) or "none".
     """
     if not isinstance(question, str) or not question.strip():
         return {"answer": "Please type a question.", "sources": [],
@@ -203,14 +254,20 @@ def ask_rag(question: str, k: int = TOP_K) -> dict:
                 "top_score": round(top, 3)}
 
     cited = sorted({int(n) for n in re.findall(r"\[(\d+)\]", answer) if 1 <= int(n) <= len(hits)})
+    citation_mode = "model"
+    if not cited:
+        # The model forgot to cite: match each sentence to its closest passage.
+        answer, cited = add_citations(answer, hits)
+        citation_mode = "automatic"
     if cited:
         sources = [_source(n, hits.iloc[n - 1]) for n in cited]
     else:
-        # The model forgot to cite: show the three best passages, flagged.
+        # Nothing matched closely enough: show the three best passages, flagged.
         sources = [_source(n, hits.iloc[n - 1]) for n in range(1, min(3, len(hits)) + 1)]
-        answer += "\n\n(The model did not mark its citations; the passages below were retrieved.)"
+        answer += "\n\n(No citation could be matched; the passages below were retrieved.)"
+        citation_mode = "none"
     return {"answer": answer, "sources": sources, "refused": False,
-            "reason": "", "top_score": round(top, 3)}
+            "reason": "", "top_score": round(top, 3), "citation_mode": citation_mode}
 
 
 def rag_for_category(category: str) -> dict:
