@@ -168,7 +168,12 @@ def render_rag(res, refused_note):
         if res.get("reason"):
             msg += f"\n\n_Reason: {res['reason']}_"
         return msg
-    return f"{res.get('answer', '')}\n\n**Sources**\n\n{format_sources_md(res.get('sources'))}"
+    note = ""
+    if res.get("citation_mode") == "automatic":
+        note = ("\n\n_Citation marks [n] were added automatically by matching each sentence "
+                "to the closest retrieved passage._")
+    return (f"{res.get('answer', '')}{note}\n\n**Sources**\n\n"
+            f"{format_sources_md(res.get('sources'))}")
 
 
 # ---------------------------------------------------------------------------
