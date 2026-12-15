@@ -117,9 +117,9 @@ Model ID:
 
 ## Demo
 
-The interactive Gradio application will be made available through Hugging Face Spaces.
+The interactive Gradio application is available on Hugging Face Spaces.
 
-**Demo link:** To be added once the application is deployed.
+**Demo link:** https://huggingface.co/spaces/alixbauret/chainwise-ai (see [Run the app](#run-the-app) below).
 
 ## Team Contributions
 
@@ -173,55 +173,61 @@ The classifier returns:
 - The predicted incident category.
 - A model score associated with the prediction.
 
-Run the app
+## Run the app
 
-Live demo: https://huggingface.co/spaces/alixbauret/chainwise-ai
+**Live demo:** https://huggingface.co/spaces/alixbauret/chainwise-ai
 
 The app has two tabs:
 
-Incident Classification: describe a supply chain incident. The app predicts its category with the fine-tuned DistilBERT model, gives a risk level (High / Medium / Low) with the reasons behind it, lists recommended actions and, if the box is ticked, adds documented mitigation ideas from the knowledge base with their sources.
-Ask the Supply Chain Assistant: ask a question about supply chain risk. The answer comes only from the 30 collected reports and cites its sources. Questions the documents cannot answer, or that ask to predict a specific future event, are refused.
+1. **Incident Classification**: describe a supply chain incident. The app predicts its category with the fine-tuned DistilBERT model, gives a risk level (High / Medium / Low) with the reasons behind it, lists recommended actions and, if the box is ticked, adds documented mitigation ideas from the knowledge base with their sources.
+2. **Ask the Supply Chain Assistant**: ask a question about supply chain risk. The answer comes only from the 30 collected reports and cites its sources. Questions the documents cannot answer, or that ask to predict a specific future event, are refused.
 
 The "About / module status" panel at the bottom of the app shows which version of each module is running.
 
-How the modules fit together
-Step	Module	File
-Incident → category + confidence	Fine-tuned DistilBERT (V4), loaded from the Hugging Face Hub	CamMetz/chainwise-distilbert-supply-chain-v4
-Category → risk level, reasons, actions	Rule-based risk engine	src/risk_engine.py
-Question → answer with citations	RAG: bge-small embeddings + FAISS index + Qwen2.5-1.5B-Instruct	rag/rag.py, rag/rag_outputs/
-Interface and integration	Gradio	app.py
-Run it locally
+### How the modules fit together
+
+| Step | Module | File |
+|---|---|---|
+| Incident → category + confidence | Fine-tuned DistilBERT (V4), loaded from the Hugging Face Hub | `CamMetz/chainwise-distilbert-supply-chain-v4` |
+| Category → risk level, reasons, actions | Rule-based risk engine | `src/risk_engine.py` |
+| Question → answer with citations | RAG: bge-small embeddings + FAISS index + Qwen2.5-1.5B-Instruct | `rag/rag.py`, `rag/rag_outputs/` |
+| Interface and integration | Gradio | `app.py` |
+
+### Run it locally
 
 Requirements: Python 3.10+, about 5 GB of free disk space (the RAG language model alone is about 3 GB).
 
-bash
+```bash
 git clone https://github.com/CamMetz/ChainWise-AI.git
 cd ChainWise-AI
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install --no-cache-dir -r requirements.txt
 python app.py
+```
 
 Then open http://127.0.0.1:7860.
 
 The first run downloads the classifier (about 270 MB) and, at the first RAG question, the language model (about 3 GB). On a laptop CPU a RAG answer then takes about 20 to 60 seconds.
 
-Mac note: if faiss-cpu fails to install ("Failed building wheel… swig"), install the prebuilt version with pip install --only-binary=:all: faiss-cpu, then run the requirements install again.
+**Mac note:** if `faiss-cpu` fails to install ("Failed building wheel… swig"), install the prebuilt version with `pip install --only-binary=:all: faiss-cpu`, then run the requirements install again.
 
-Deployment (Hugging Face Spaces)
+### Deployment (Hugging Face Spaces)
 
-The Space runs on the free CPU basic hardware with the Gradio SDK. It contains app.py, requirements.txt, src/ and rag/. The Space does not update automatically from GitHub: after changing one of these files, upload it again, for example:
+The Space runs on the free **CPU basic** hardware with the Gradio SDK. It contains `app.py`, `requirements.txt`, `src/` and `rag/`. The Space does **not** update automatically from GitHub: after changing one of these files, upload it again, for example:
 
-bash
+```bash
 hf auth login                      # token with write access
 hf upload alixbauret/chainwise-ai app.py app.py --repo-type space
 hf upload alixbauret/chainwise-ai rag rag --repo-type space
+```
 
 A Space that has not been used for a while goes to sleep and takes a few minutes to restart. Before a demo, open it in a fresh browser tab and ask one question to warm it up.
 
-Limitations
-RAG answers take 20 to 60 seconds on the free CPU hardware. GPU acceleration with ZeroGPU was tried but failed at the platform level (GPU worker initialisation error).
-ChainWise AI is a decision-support prototype: classifications, risk levels and recommendations can be wrong and must be reviewed by a person.
+### Limitations
+
+- RAG answers take 20 to 60 seconds on the free CPU hardware. GPU acceleration with ZeroGPU was tried but failed at the platform level (GPU worker initialisation error).
+- ChainWise AI is a decision-support prototype: classifications, risk levels and recommendations can be wrong and must be reviewed by a person.
 
 ## Acknowledgements
 
